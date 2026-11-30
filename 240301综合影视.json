@@ -1,10 +1,13 @@
 #大全XC
 
 {
+"spider": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png;md5;ae34b27a6f05ce1dbc413f1615ab1960",
+//"spider": "https://github.com/swhtv/ak/raw/refs/heads/main/NEW260603BXS.jar",
+	
 //"spider":"https://github.com/swhtv/ak/raw/refs/heads/main/fan%20(4).txt;md5;363b678342a43763ffbc6c3ec6c5fc0b",
 //"spider": "https://github.com/swhtv/1/raw/refs/heads/main/applejar.jar",
 //"spider": "https://github.com/swhtv/box/raw/refs/heads/main/spider.jar;md5;3d161697458ecbcd2651a749db761ba1",
-"spider": "https://github.com/swhtv/ak/raw/refs/heads/main/NEW260603BXS.jar",
+
 //"spider": "https://github.com/swhtv/ak/raw/refs/heads/main/BXS.jar",
 //"spider": "https://github.com/swhtv/box/raw/refs/heads/main/BXS.jar",
 //"spider": "https://github.com/swhtv/ak/raw/refs/heads/main/aidaox-20260804-210243.jar",
@@ -397,7 +400,405 @@
       "ext": "https://raw.githubusercontent.com/swhtv/box/refs/heads/main/%E8%B1%86%E7%93%A3%E5%BD%B1%E8%A6%96%5B%E5%AF%BC%E8%88%AA%5D.json"
     },      
 
+  {
+      "name": "🚀┃韩剧┃秒播",
+      "key": "Hxq",
+      "type": 3,
+"jar": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png;md5;ae34b27a6f05ce1dbc413f1615ab1960",
+      "api": "csp_HxqAmns",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1
+    },
+    {
+      "name": "🚀┃瓜子┃秒播",
+      "key": "Guazi",
+      "type": 3,
+"jar": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png;md5;ae34b27a6f05ce1dbc413f1615ab1960",
+      "api": "csp_GuaziAmns",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "ext": "Guazi"
+    },
+    {
+      "name": "🚀┃金牌┃秒播",
+      "key": "JinPai",
+      "type": 3,
+"jar": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png;md5;ae34b27a6f05ce1dbc413f1615ab1960",
+      "api": "csp_JinPaiAmns",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1
+    },
+    {
+      "name": "🚀┃秋天┃秒播",
+      "key": "NewGrV2",
+      "type": 3,
+"jar": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png;md5;ae34b27a6f05ce1dbc413f1615ab1960",
+      "api": "csp_NewGrV2Amns",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "ext": "NewGrV2"
+    },
+    {
+      "name": "📦┃师兄┃APP",
+      "key": "AppV7Dsx",
+      "type": 3,
+"jar": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png;md5;ae34b27a6f05ce1dbc413f1615ab1960",
+      "api": "csp_AppV7Amns",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "ext": "AppV7Dsx"
+    },
+    {
+      "name": "📦┃浮舟┃APP",
+      "key": "AppV7Fz",
+      "type": 3,
+"jar": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png;md5;ae34b27a6f05ce1dbc413f1615ab1960",
+      "api": "csp_AppV7Amns",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "ext": "AppV7Fz"
+    },
+    {
+      "name": "📦┃星野┃APP",
+      "key": "AppV7Xy",
+      "type": 3,
+"jar": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png;md5;ae34b27a6f05ce1dbc413f1615ab1960",
+      "api": "csp_AppV7Amns",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "ext": "AppV7Xy"
+    },
+    {
+      "name": "📦┃织锦┃APP",
+      "key": "AppV7Zjdr",
+      "type": 3,
+"jar": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png;md5;ae34b27a6f05ce1dbc413f1615ab1960",
+      "api": "csp_AppV7Amns",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "ext": "AppV7Zjdr"
+    },
+    {
+      "name": "📦┃玄珠┃APP",
+      "key": "AppV7Xyz",
+      "type": 3,
+"jar": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png;md5;ae34b27a6f05ce1dbc413f1615ab1960",
+      "api": "csp_AppV7Amns",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "ext": "AppV7Xyz"
+    },
+   
+    {
+      "name": "📦┃鸣泉┃APP",
+      "key": "AppV7Mtq",
+      "type": 3,
+"jar": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png;md5;ae34b27a6f05ce1dbc413f1615ab1960",
+      "api": "csp_AppV7Amns",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "ext": "AppV7Mtq"
+    },
+    {
+      "name": "📦┃琳琅┃APP",
+      "key": "AppV7Llq",
+      "type": 3,
+"jar": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png;md5;ae34b27a6f05ce1dbc413f1615ab1960",
+      "api": "csp_AppV7Amns",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "ext": "AppV7Llq"
+    },
+ 
+   
+ 
+    {
+      "name": "📽️┃豪堪┃短剧",
+      "key": "HHkk",
+      "type": 3,
+"jar": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png;md5;ae34b27a6f05ce1dbc413f1615ab1960",
+      "api": "csp_HHkkAmns",
+      "searchable": 0,
+      "quickSearch": 0,
+      "changeable": 1,
+      "genre": "shortdrama"
+    },
+    {
+      "name": "📽️┃盒马┃短剧",
+      "key": "Hema",
+      "type": 3,
+"jar": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png;md5;ae34b27a6f05ce1dbc413f1615ab1960",
+      "api": "csp_HemaAmns",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "genre": "shortdrama"
+    },
+    {
+      "name": "📽️┃拜拜┃短剧",
+      "key": "Bddj",
+      "type": 3,
+"jar": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png;md5;ae34b27a6f05ce1dbc413f1615ab1960",
+      "api": "csp_BddjAmns",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "genre": "shortdrama"
+    },
+    {
+      "name": "📽️┃围观┃短剧",
+      "key": "Wgdj",
+      "type": 3,
+"jar": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png;md5;ae34b27a6f05ce1dbc413f1615ab1960",
+      "api": "csp_WgdjAmns",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "genre": "shortdrama"
+    },
+    {
+      "name": "📽️┃喵喵┃短剧",
+      "key": "Qmdj",
+      "type": 3,
+"jar": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png;md5;ae34b27a6f05ce1dbc413f1615ab1960",
+      "api": "csp_QmdjAmns",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "genre": "shortdrama"
+    },
+    {
+      "name": "📽️┃星星┃短剧",
+      "key": "Xydj",
+      "type": 3,
+"jar": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png;md5;ae34b27a6f05ce1dbc413f1615ab1960",
+      "api": "csp_XydjAmns",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "genre": "shortdrama"
+    },
+    {
+      "name": "🔆┃橘汁┃快速",
+      "key": "Juzhi",
+      "type": 3,
+"jar": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png;md5;ae34b27a6f05ce1dbc413f1615ab1960",
+      "api": "csp_JuzhiAmns",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "ext": "Juzhi"
+    },
+    {
+      "name": "🔆┃热播┃快速",
+      "key": "Rbys",
+      "type": 3,
+"jar": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png;md5;ae34b27a6f05ce1dbc413f1615ab1960",
+      "api": "csp_RbysAmns",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "ext": "Rbys"
+    },
+    {
+      "name": "🔆┃杜北┃快速",
+      "key": "Dubk",
+      "type": 3,
+"jar": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png;md5;ae34b27a6f05ce1dbc413f1615ab1960",
+      "api": "csp_DubkAmns",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "ext": "Dubk"
+    },
+    {
+      "name": "🔆┃荐片┃快速",
+      "key": "JPian",
+      "type": 3,
+"jar": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png;md5;ae34b27a6f05ce1dbc413f1615ab1960",
+      "api": "csp_JPianAmns",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "ext": "JPian"
+    },
+    {
+      "name": "🔆┃爱看┃采集",
+      "key": "AiBot",
+      "type": 3,
+"jar": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png;md5;ae34b27a6f05ce1dbc413f1615ab1960",
+      "api": "csp_AiBotAmns",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1
+    },
+    {
+      "name": "🌍┃爱瓜┃墙外",
+      "key": "AiGua",
+      "type": 3,
+"jar": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png;md5;ae34b27a6f05ce1dbc413f1615ab1960",
+      "api": "csp_AiGuaAmns",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1
+    },
+    {
+      "name": "🌍┃U视┃墙外",
+      "key": "Ysp",
+      "type": 3,
 
+      "api": "csp_YspAmns",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1
+    },
+    {
+      "name": "🌍┃欧乐┃墙外",
+      "key": "Olyy",
+      "type": 3,
+      "api": "csp_OlyyAmns",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1
+    },
+    {
+      "name": "🌍┃壹帆┃墙外",
+      "key": "Aiyf",
+      "type": 3,
+      "api": "csp_AiyfAmns",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1
+    },
+    {
+      "name": "📡┃哔哩┃Live",
+      "key": "Bilive",
+      "type": 3,
+      "api": "csp_BiliveAmns",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "style": {
+        "type": "rect",
+        "ratio": 1.433
+      }
+    },
+   
+
+
+
+
+{
+            "key": "csp_xml无尽资源",
+            "name": " SW-華-wujin",
+            "type": 1,
+            "api": "https://api.wujinapi.me/api.php/provide/vod/",
+            "searchable": 1,
+            "quickSearch": 1,
+            "categories": [
+               "国产剧",
+                "香港剧",
+                "台湾剧",
+                "美国剧",
+                "纪录片",
+                "邵氏电影",           
+                "韩国剧",
+                "日本剧",
+                "海外剧",
+                  "年代穿越",
+                   "古装仙伕",
+                  "现代都市",
+                   "足球",
+                  "篮球",
+                 "演唱会",
+                 "预告片",
+                 "影市解说",
+                "动作片",
+                 "动画片",
+                "犯罪片",
+                "奇幻片",         
+                "喜剧片",
+                "爱情片",
+                "科幻片",
+                "恐怖片",
+                "剧情片",
+                "战争片",
+                "大陆综艺",
+                "日韩综艺",
+                "港台综艺",
+                "欧梅综艺",
+                "国产动漫",
+                "日韩动漫",
+                "欧美动漫",
+                "悬疑片",
+                "泰剧",
+                 "港台三级",
+                  "韩国伦理",
+                 "日本伦理",
+                  "西方伦理",
+                  "两性课堂 ",
+                "写真热舞"
+
+            ]
+        },
+
+
+{
+      "key": "s河豚",
+      "name": "🥇s河豚",
+      "type": 3,
+      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/shenjh2023/2024tv/refs/heads/main/py/%5B4K%5D%E6%B2%B3%E8%B1%9A.py"
+    },
+{
+      "key": "s咕噜",
+      "name": "🥇s咕噜",
+      "type": 3,
+      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/shenjh2023/2024tv/refs/heads/main/py/%5B4K%5D%E5%92%95%E5%99%9C.py"
+    },
+{
+      "key": "s努努影院",
+      "name": "🥇s努努影院",
+      "type": 3,
+      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/shenjh2023/2024tv/refs/heads/main/py/%E5%8A%AA%E5%8A%AA%E5%BD%B1%E9%99%A2.py"
+    },
+    {
+      "key": "s大马猴",
+      "name": "🥇s大马猴",
+      "type": 3,
+      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/shenjh2023/2024tv/refs/heads/main/py/%E5%A4%A7%E9%A9%AC%E7%8C%B4.py"
+    },
+
+
+
+{
+      "key": "豆瓣2",
+      "name": "📢267影院仅测试，安装24hr后请卸载！",
+      "type": 3,
+      "api": "csp_Douban",
+      "searchable": 0
+    },
+    {
+      "key": "豆瓣1",
+      "name": "📢SSS线路-需电信网络📢",
+      "type": 3,
+      "api": "csp_Notice",
+      "searchable": 1,
+      "jar": "https://ncstatic-file.clewm.net/rsrc/2026/0307/11/f3b31497ca266ea4f8a89c88e9385f48.jpg;md5;ff4f99fad585f4935fcaa06e3092e44a",
+      "ext": "https://aaa.v.nxog.top/m/公告?b=如果失效等候更新或者在线更新本地包防失效"
+    },
+
+{"key": "红果短剧","name": "红果 ┆短剧-華哥","type": 3,"api": "https://gh-proxy.org/https://github.com/qist/tvbox/blob/master/py/红果短剧.py","genre": "shortdrama"},
 
 
 
