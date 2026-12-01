@@ -775,26 +775,6 @@
 
 
 
-{
-      "key": "豆瓣2",
-      "name": "📢267影院仅测试，安装24hr后请卸载！",
-      "type": 3,
-      "api": "csp_Douban",
-      "searchable": 0
-    },
-    {
-      "key": "豆瓣1",
-      "name": "📢SSS线路-需电信网络📢",
-      "type": 3,
-      "api": "csp_Notice",
-      "searchable": 1,
-      "jar": "https://ncstatic-file.clewm.net/rsrc/2026/0307/11/f3b31497ca266ea4f8a89c88e9385f48.jpg;md5;ff4f99fad585f4935fcaa06e3092e44a",
-      "ext": "https://aaa.v.nxog.top/m/公告?b=如果失效等候更新或者在线更新本地包防失效"
-    },
-
-{"key": "红果短剧","name": "红果 ┆短剧-華哥","type": 3,"api": "https://gh-proxy.org/https://github.com/qist/tvbox/blob/master/py/红果短剧.py","genre": "shortdrama"},
-
-
 
    {"key":"drpy_js_豆瓣","name":"豆瓣 | 热播[js]","type":3,"api":"https://ghproxy.net/https://raw.githubusercontent.com/hjdhnx/dr_py/main/libs/drpy2.min.js","ext":"https://raw.githubusercontent.com/swhtv/box2/refs/heads/main/260411%E8%B1%86%E7%93%A3JS"}
  
