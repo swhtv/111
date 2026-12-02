@@ -3,12 +3,12 @@
 {
 //"spider": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png;md5;ae34b27a6f05ce1dbc413f1615ab1960",
 //"spider": "https://github.com/swhtv/ak/raw/refs/heads/main/NEW260603BXS.jar",
-"spider":"https://github.com/swhtv/box2/raw/refs/heads/main/kjtw.jar",	
+//"spider":"https://github.com/swhtv/box2/raw/refs/heads/main/kjtw.jar",	
 //"spider":"https://github.com/swhtv/ak/raw/refs/heads/main/fan%20(4).txt;md5;363b678342a43763ffbc6c3ec6c5fc0b",
 //"spider": "https://github.com/swhtv/1/raw/refs/heads/main/applejar.jar",
 //"spider": "https://github.com/swhtv/box/raw/refs/heads/main/spider.jar;md5;3d161697458ecbcd2651a749db761ba1",
 
-//"spider": "https://github.com/swhtv/ak/raw/refs/heads/main/BXS.jar",
+"spider": "https://github.com/swhtv/ak/raw/refs/heads/main/BXS.jar",
 //"spider": "https://github.com/swhtv/box/raw/refs/heads/main/BXS.jar",
 //"spider": "https://github.com/swhtv/ak/raw/refs/heads/main/aidaox-20260804-210243.jar",
 	
@@ -47,7 +47,16 @@
     "warningText": "華哥提示不要相信視頻中的广告.多謝大家.",
     "sites": [
 
-
+   {
+      "name": "☀金牌-華哥",
+      "key": "金 牌 影视",
+      "type": 3,
+"jar": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png;md5;ae34b27a6f05ce1dbc413f1615ab1960",
+      "api": "csp_JinPaiAmns",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1
+    },
 
 
  {
