@@ -1187,9 +1187,22 @@
     },
    
   
-
+{
+   "key": "py_huangguo",
+   "name": "黄果短剧",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/chenyuzuoyou/hipy-drpy2/refs/heads/main/tvbox/js/ss/huangguo.py",
+   "ext": ""
+  },
  
-
+  {
+   "key": "py_huangdou",
+   "name": "黄豆短剧",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/chenyuzuoyou/hipy-drpy2/refs/heads/main/tvbox/js/ss/huangdou.py",
+   "ext": ""
+  },
+ 
   
 
 
