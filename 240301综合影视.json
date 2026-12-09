@@ -47,9 +47,20 @@
     "warningText": "華哥提示不要相信視頻中的广告.多謝大家.",
     "sites": [
 
-   {
+{
       "name": "☀金牌-華哥",
       "key": "金 牌 影视",
+      "type": 3,
+ "jar": "https://github.com/swhtv/box2/raw/refs/heads/main/kjtw.jar",
+            "api": "csp_Jpys",
+            "ext": "https://m.hkybqufgh.com,https://m.sizhengxt.com,https://m.9zhoukj.com,https://m.sizhengxt.com,https://m.jiabaide.cn"
+        },
+
+
+
+   {
+      "name": "金 牌-華哥",
+      "key": "☀金牌-華哥",
       "type": 3,
 "jar": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png;md5;ae34b27a6f05ce1dbc413f1615ab1960",
       "api": "csp_JinPaiAmns",
@@ -59,15 +70,7 @@
     },
 
 
- {
-            "key": "金 牌 影视",
-            "name": "☀金牌-華哥",
-            "type": 3,
- "jar": "https://github.com/swhtv/box2/raw/refs/heads/main/kjtw.jar",
-            "api": "csp_Jpys",
-            "ext": "https://m.hkybqufgh.com,https://m.sizhengxt.com,https://m.9zhoukj.com,https://m.sizhengxt.com,https://m.jiabaide.cn"
-        },
-
+ 
 
 
   {
