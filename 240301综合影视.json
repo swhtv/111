@@ -623,7 +623,128 @@
             ]
         },
 
+{
+   "key": "youtube_jar",
+   "name": "油管 | Jar",
+   "type": 3,
+   "api": "csp_Youtube",
+   "jar": "https://github.com/cluntop/tvbox/raw/refs/heads/main/jar/yt_Shawn.jar",
+   "style": {
+    "type": "rect",
+    "ratio": 1.5
+   },
+   "ext": {
+    "json": "https://github.com/cluntop/tvbox/raw/refs/heads/main/lib/yt.json",
+    "lang": "zh-CN",
+    "region": "US"
+   }
+  },
 
+{
+   "key": "油管py",
+   "name": "油管 | PY",
+   "type": 3,
+   "api": "https://github.com/cluntop/tvbox/raw/refs/heads/main/py/ytb.py",
+   "searchable": 1,
+   "quickSearch": 1,
+   "style": {
+    "type": "rect",
+    "ratio": 1.33
+   },
+   "ext": {
+    "count": "https://github.com/cluntop/tvbox/raw/refs/heads/main/lib/yt2.json",
+    "cookie": ""
+   },
+   "filterable": 1
+  },
+
+{
+   "key": "华人so",
+   "name": "华人视频",
+   "type": 3,
+   "api": "csp_ProxySpider",
+   "searchable": 1,
+   "quickSearch": 1,
+   "style": {
+    "type": "rect",
+    "ratio": 1.33
+   },
+   "ext": {
+    "class": "Hua"
+   },
+   "filterable": 1
+  },
+
+{
+   "key": "py_huavod",
+   "name": "华视[py]",
+   "type": 3,
+   "api": "https://github.com/cluntop/tvbox/raw/refs/heads/main/py/huavod.py",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+{
+   "key": "py_4KAV",
+   "name": "4KAV[py]",
+   "type": 3,
+   "api": "https://github.com/cluntop/tvbox/raw/refs/heads/main/py/4KAV.py",
+   "quickSearch": 1,
+   "searchable": 1,
+   "filterable": 1
+  },
+{
+   "key": "py_ppnix",
+   "name": "PPnix[py]",
+   "type": 3,
+   "api": "https://github.com/cluntop/tvbox/raw/refs/heads/main/py/ppnix.py"
+  },
+
+{
+   "key": "py_libvio",
+   "name": "LIBVIO[py]",
+   "type": 3,
+   "api": "https://github.com/cluntop/tvbox/raw/refs/heads/main/py/libvio.py",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+
+{
+   "key": "py_kkys",
+   "name": "可可追剧[py]",
+   "type": 3,
+   "api": "https://github.com/cluntop/tvbox/raw/refs/heads/main/py/kkys.py",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+
+{
+   "key": "py_bubuzhuiju",
+   "name": "布布追剧[py]",
+   "type": 3,
+   "api": "https://github.com/cluntop/tvbox/raw/refs/heads/main/py/bubuzhuiju.py",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+{
+   "key": "py_wbbb",
+   "name": "歪比巴卜[py]",
+   "type": 3,
+   "api": "https://github.com/cluntop/tvbox/raw/refs/heads/main/py/wbbb.py",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+
+{
+   "key": "py_yangshipin",
+   "name": "直播[py]",
+   "type": 3,
+   "api": "https://github.com/cluntop/tvbox/raw/refs/heads/main/py/yangshipin.py"
+  },
 
 
 
