@@ -98,37 +98,8 @@
         
 
 
-    {
-            "key": "csp_XYQHiker_日日撸",
-            "name": "日日撸",
-            "type": 3,
-            "api": "csp_XYQHiker",
-            "searchable": 1,
-            "quickSearch": 0,
-            "filterable": 0,
-           "ext": "https://ghfast.top/https://raw.githubusercontent.com/yigedashu/xwck/refs/heads/main/lib/日日撸.json",
-            "style": {
-                "type": "rect",
-                "ratio": 1.6
-            }
-        },
        
-    
-      
-        {
-            "key": "csp_XYQHiker_黄色仓库123",
-            "name": "黄色仓库123",
-            "type": 3,
-            "api": "csp_XYQHiker",
-            "searchable": 1,
-            "quickSearch": 0,
-            "filterable": 0,
-           "ext": "https://ghfast.top/https://raw.githubusercontent.com/yigedashu/xwck/refs/heads/main/lib/黄色仓库123.json",
-            "style": {
-                "type": "rect",
-                "ratio": 1.6
-            }
-        },
+   
         
   {
       "key": "新极品资源站",
@@ -252,15 +223,7 @@
       "filterable": 0
     },
    
-    {
-      "key": "小鸡资源站",
-      "name": "小鸡资源站",
-      "type": 1,
-      "api": "https://267proxy.13051305.xyz/https://api.xiaojizy.live/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
+ 
    
     {
       "key": "番号资源站",
@@ -316,16 +279,7 @@
       "quickSearch": 1,
       "filterable": 0
     },
-   
-    {
-      "key": "搜av资源站",
-      "name": "搜av资源站",
-      "type": 1,
-      "api": "https://267proxy.13051305.xyz/https://api.souavzyw.net/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
+
    
    
     {
@@ -338,28 +292,9 @@
       "filterable": 0
     },
    
-    {
-      "key": "香X儿资源站",
-      "name": "香X儿资源站",
-      "type": 1,
-      "api": "https://267proxy.13051305.xyz/https://www.gdlsp.com/api/json.php",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
+ 
 
 
-  {
-      "key": "非凡",
-      "name": "🔞非凡",
-      "type": 0,
-      "api": "https://267proxy.13051305.xyz/http://cj.ffzyapi.com/api.php/provide/vod/at/xml/",
-      "searchable": 1,
-      "changeable": 1,
-      "categories": [
-        "伦理片"
-      ]
-    },
     
     {
       "key": "大地采集",
@@ -398,21 +333,6 @@
 	
 
 
-
- {
-            "key": "csp_XYQHiker_ggjav",
-            "name": "GGJAV",
-            "type": 3,
-            "api": "csp_XYQHiker",
-            "searchable": 1,
-            "quickSearch": 0,
-            "filterable": 0,
-           "ext": "https://ghfast.top/https://raw.githubusercontent.com/yigedashu/xwck/refs/heads/main/lib/ggjav.json",
-            "style": {
-                "type": "rect",
-                "ratio": 1.6
-            }
-        },
 
   {
       "key": "大N子",
