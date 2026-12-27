@@ -553,15 +553,7 @@
     },
     
    
-    {
-      "searchable": 1,
-      "search": 1,
-      "quickSearch": 1,
-      "api": "https://api.xjzyapi.com/provide/vod",
-      "key": "小鸡",
-      "type": 1,
-      "name": "🍊小鸡"
-    },
+ 
     {
       "searchable": 1,
       "search": 1,
@@ -618,15 +610,7 @@
       "name": "🍊黑料"
     },
    
-    {
-      "searchable": 1,
-      "search": 1,
-      "quickSearch": 1,
-      "api": "https://api.souavzyw.net/api.php/provide/vod/",
-      "key": "搜片",
-      "type": 1,
-      "name": "🍊搜片"
-    },
+  
     {
       "searchable": 1,
       "search": 1,
@@ -721,292 +705,7 @@
 
     
        
-        {
-            "key": "测试9",
-            "name": "测试",
-            "type": 3,
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/yigedashu/xwck/refs/heads/main/lib/XBPQ.jar",
-            "api": "csp_XBPQ",
-            "ext": {
-                "分类url": "https://996624.xyz/{cateId}/page/{catePg}/;;z",
-                "简介": "????水印广告勿信，谨防诈骗??"
-            }
-        },
-      
-     
-      
-       
-        {
-            "key": "csp_XYQHiker_xnxx",
-            "name": "XNXX(XYQHiker)",
-            "type": 3,
-            "api": "csp_XYQHiker",
-            "searchable": 1,
-            "quickSearch": 0,
-            "filterable": 0,
-           "ext": "https://ghfast.top/https://raw.githubusercontent.com/yigedashu/xwck/refs/heads/main/lib/xnxx.json",
-            "style": {
-                "type": "rect",
-                "ratio": 1.6
-            }
-        },
-        {
-            "key": "csp_XYQHiker_njavtv.com",
-            "name": "Njavtv(XYQHiker)",
-            "type": 3,
-            "api": "csp_XYQHiker",
-            "searchable": 1,
-            "quickSearch": 0,
-            "filterable": 0,
-           "ext": "https://ghfast.top/https://raw.githubusercontent.com/yigedashu/xwck/refs/heads/main/lib/njavtv.json",
-            "style": {
-                "type": "rect",
-                "ratio": 1.6
-            }
-        },
-        {
-            "key": "csp_XYQHiker_njavtv.com",
-            "name": "Njavtv.com(XYQHiker)",
-            "type": 3,
-            "api": "csp_XYQHiker",
-            "searchable": 1,
-            "quickSearch": 0,
-            "filterable": 0,
-           "ext": "https://ghfast.top/https://raw.githubusercontent.com/yigedashu/xwck/refs/heads/main/lib/爱妻艺.json",
-            "style": {
-                "type": "rect",
-                "ratio": 1.6
-            }
-        },
-       
-       
-        {
-            "key": "csp_XYQHiker_91porn_asia",
-            "name": "91porn_asia",
-            "type": 3,
-            "api": "csp_XYQHiker",
-            "searchable": 1,
-            "quickSearch": 0,
-            "filterable": 0,
-           "ext": "https://ghfast.top/https://raw.githubusercontent.com/yigedashu/xwck/refs/heads/main/lib/91porn_asia.json",
-            "style": {
-                "type": "rect",
-                "ratio": 1.75
-            }
-        },
-        {
-            "key": "csp_XYQHiker_jable",
-            "name": "Jable④",
-            "type": 3,
-            "api": "csp_XYQHiker",
-            "searchable": 1,
-            "quickSearch": 0,
-            "filterable": 0,
-           "ext": "https://ghfast.top/https://raw.githubusercontent.com/yigedashu/xwck/refs/heads/main/lib/jable.json",
-            "style": {
-                "type": "rect",
-                "ratio": 1.6
-            }
-        },
-        
     
-       
-        {
-            "key": "18j.tv",
-            "name": "18j.tv",
-            "type": 3,
-            "api": "csp_XBPQ",
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/yigedashu/xwck/refs/heads/main/lib/XBPQ.jar",
-            "spider": "https://ghfast.top/https://raw.githubusercontent.com/yigedashu/xwck/refs/heads/main/lib/XBPQ.jar",
-            "ext": {
-                "主页url": "https://18j.tv/",
-                "直接播放": "1",
-                "嗅探词": "index.m3u8#.mp4#m3u8#.m3u8#/tos/#.flv#video/tos",
-                "图片": "data-original=\"&&\"",
-                "标题": "title=\"&&\"",
-                "链接": "href=\"&&\"",
-                "分类url": "https://18j.tv/show/{cateId}/nid/1/page/{catePg}/sid/1/",
-                "分类": "国产$1#日韩$2#欧美$3#伦理$4#动漫$16"
-            }
-        },
-        {
-            "key": "csp_XYQHiker_18av",
-            "name": "18AV",
-            "type": 3,
-            "api": "csp_XYQHiker",
-            "searchable": 1,
-            "quickSearch": 0,
-            "filterable": 0,
-           "ext": "https://ghfast.top/https://raw.githubusercontent.com/yigedashu/xwck/refs/heads/main/lib/18av.json",
-            "style": {
-                "type": "rect",
-                "ratio": 1.6
-            }
-        },
-        
-      
-        {
-            "key": "csp_XYQHiker_airav",
-            "name": "AirAV",
-            "type": 3,
-            "api": "csp_XYQHiker",
-            "searchable": 1,
-            "quickSearch": 0,
-            "filterable": 0,
-           "ext": "https://ghfast.top/https://raw.githubusercontent.com/yigedashu/xwck/refs/heads/main/lib/airav.json",
-            "style": {
-                "type": "rect",
-                "ratio": 1.6
-            }
-        },
-        {
-            "key": "csp_XYQHiker_hohoj",
-            "name": "HOHOJ",
-            "type": 3,
-            "api": "csp_XYQHiker",
-            "searchable": 1,
-            "quickSearch": 0,
-            "filterable": 0,
-           "ext": "https://ghfast.top/https://raw.githubusercontent.com/yigedashu/xwck/refs/heads/main/lib/hohoj.json",
-            "style": {
-                "type": "rect",
-                "ratio": 1.6
-            }
-        },
-        {
-            "key": "csp_XYQHiker_kanav",
-            "name": "KANAV",
-            "type": 3,
-            "api": "csp_XYQHiker",
-            "searchable": 1,
-            "quickSearch": 0,
-            "filterable": 0,
-           "ext": "https://ghfast.top/https://raw.githubusercontent.com/yigedashu/xwck/refs/heads/main/lib/kanav.json",
-            "style": {
-                "type": "rect",
-                "ratio": 1.6
-            }
-        },
-       
-
-
-        {
-            "key": "pronlulu",
-            "name": "pronlulu",
-            "type": 3,
-            "api": "csp_XBPQ",
-            "recordable": 0,
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/yigedashu/xwck/refs/heads/main/lib/XBPQ.jar",
-            "ext": {
-                "直接播放": "1",
-                "嗅探词": ".m3u8#.mp4",
-                "分类url": "https://www.pornlulu.com/cat/{cateId}?page={catePg}",
-                "分类": "國產自拍$263#中文字幕$48#日本有碼$269國產情色460#日本無碼$270#國產精品$249強姦亂倫$13#歐美精品$260#制服誘惑$92#蘿莉少女$103#成人動漫$274#美女主播$264#亞洲有碼$105#國產主播$268#國產視頻$304#巨乳美乳$93#歐美極品$266#自拍偷拍$28#騎兵有碼$261#無碼專區$254#抖陰視頻$25"
-            }
-        },
-        {
-            "key": "csp_XYQHiker_porn87",
-            "name": "porn87",
-            "type": 3,
-            "api": "csp_XYQHiker",
-            "searchable": 1,
-            "quickSearch": 0,
-            "filterable": 0,
-           "ext": "https://ghfast.top/https://raw.githubusercontent.com/yigedashu/xwck/refs/heads/main/lib/porn87.json",
-            "style": {
-                "type": "rect",
-                "ratio": 1.6
-            }
-        },
-      
-        {
-            "key": "csp_XYQHiker_qinav",
-            "name": "Qinav",
-            "type": 3,
-            "api": "csp_XYQHiker",
-            "searchable": 1,
-            "quickSearch": 0,
-            "filterable": 0,
-           "ext": "https://ghfast.top/https://raw.githubusercontent.com/yigedashu/xwck/refs/heads/main/lib/qinav.json",
-            "style": {
-                "type": "rect",
-                "ratio": 1.6
-            }
-        },
-       
-        {
-            "key": "csp_XYQHiker_xHamster",
-            "name": "xHamster",
-            "type": 3,
-            "api": "csp_XYQHiker",
-            "searchable": 1,
-            "quickSearch": 0,
-            "filterable": 0,
-           "ext": "https://ghfast.top/https://raw.githubusercontent.com/yigedashu/xwck/refs/heads/main/lib/xHamster.json",
-            "style": {
-                "type": "rect",
-                "ratio": 1.6
-            }
-        },
-        {
-            "key": "csp_XYQHiker_xvideos",
-            "name": "Xvideos",
-            "type": 3,
-            "api": "csp_XYQHiker",
-            "searchable": 1,
-            "quickSearch": 0,
-            "filterable": 0,
-           "ext": "https://ghfast.top/https://raw.githubusercontent.com/yigedashu/xwck/refs/heads/main/lib/xvideos.json",
-            "style": {
-                "type": "rect",
-                "ratio": 1.6
-            }
-        },
-        {
-            "key": "csp_XYQHiker_18jav",
-            "name": "18JAV(XYQHiker)",
-            "type": 3,
-            "api": "csp_XYQHiker",
-            "searchable": 1,
-            "quickSearch": 0,
-            "filterable": 0,
-           "ext": "https://ghfast.top/https://raw.githubusercontent.com/yigedashu/xwck/refs/heads/main/lib/18jav.json",
-            "style": {
-                "type": "rect",
-                "ratio": 1.6
-            }
-        },
-        {
-            "key": "csp_XYQHiker_hohoj",
-            "name": "HOHOJ(XYQHiker)",
-            "type": 3,
-            "api": "csp_XYQHiker",
-            "searchable": 1,
-            "quickSearch": 0,
-            "filterable": 0,
-           "ext": "https://ghfast.top/https://raw.githubusercontent.com/yigedashu/xwck/refs/heads/main/lib/hohoj.json",
-            "style": {
-                "type": "rect",
-                "ratio": 1.6
-            }
-        },
-       
-      
-        {
-            "key": "kanav",
-            "name": "看AV",
-            "type": 3,
-            "filterable": 1,
-            "api": "csp_XBPQ",
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/yigedashu/xwck/refs/heads/main/lib/XBPQ.jar",
-            "ext": {
-                "分类url": "https://kanav.info/index.php/vod/type/id/{cateId}.html",
-                "分类": "中文字幕$1#日韩有码$2#日韩无码$3#国产AV$4#流出自拍$22#动漫番剧$20"
-            }
-        },
-       
-    
-        
 
 
 
@@ -1066,16 +765,7 @@
    "api": "https://www.jingpinx.com/api.php/provide/vod/",
    "ext": "proxy"
   },
-  {
-   "key": "souav",
-   "name": "souav | 采集",
-   "type": 1,
-   "api": "https://api.souavzy.vip/api.php/provide/vod/?ac=list",
-   "playUrl": "https://jiexi.souavzyw.top/m3u8/?url=",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1
-  },
+
 
 
   {
@@ -1092,13 +782,7 @@
    "api": "https://github.com/cluntop/tvbox/raw/refs/heads/main/js/ss/huangguo.py",
    "ext": ""
   },
-  {
-   "key": "py_huangguo2",
-   "name": "黄果剧场[py]",
-   "type": 3,
-   "api": "https://github.com/cluntop/tvbox/raw/refs/heads/main/js/ss/黄果剧场.py",
-   "ext": ""
-  },
+ 
   {
    "key": "py_huangdou",
    "name": "黄豆短剧[py]",
@@ -1106,13 +790,7 @@
    "api": "https://github.com/cluntop/tvbox/raw/refs/heads/main/js/ss/huangdou.py",
    "ext": ""
   },
-  {
-   "key": "py_lsys111",
-   "name": "恋丝影视[py]",
-   "type": 3,
-   "api": "https://github.com/cluntop/tvbox/raw/refs/heads/main/js/ss/lsys111.py",
-   "ext": ""
-  },
+ 
   {
    "key": "py_rolizxwnoble",
    "name": "乱伦仓库[py]",
@@ -1134,20 +812,7 @@
    "api": "https://github.com/cluntop/tvbox/raw/refs/heads/main/js/ss/xx01.py",
    "ext": ""
   },
-  {
-   "key": "py_ybhz51",
-   "name": "玉蚌含珠[py]",
-   "type": 3,
-   "api": "https://github.com/cluntop/tvbox/raw/refs/heads/main/js/ss/ybhz51.py",
-   "ext": ""
-  },
-  {
-   "key": "py_花都",
-   "name": "花都影院[py]",
-   "type": 3,
-   "api": "https://github.com/cluntop/tvbox/raw/refs/heads/main/js/ss/花都影院.py",
-   "ext": ""
-  },
+ 
   {
    "key": "py_redtube",
    "name": "RedTube[py]",
@@ -1155,13 +820,7 @@
    "api": "https://github.com/cluntop/tvbox/raw/refs/heads/main/js/ss/redtube.py",
    "ext": ""
   },
-  {
-   "key": "py_Youavhub",
-   "name": "Youavhub[py]",
-   "type": 3,
-   "api": "https://github.com/cluntop/tvbox/raw/refs/heads/main/js/ss/youav.py",
-   "ext": ""
-  },
+ 
   {
    "key": "py_owoav",
    "name": "owoav[py]",
@@ -1192,29 +851,8 @@
     "h265": true
    }
   },
-  {
-   "key": "py_51短剧",
-   "name": "51短剧[py]",
-   "type": 3,
-   "api": "https://github.com/cluntop/tvbox/raw/refs/heads/main/js/ss/51短剧.py",
-   "ext": ""
-  },
-  {
-   "key": "xp天堂",
-   "name": "XP天堂[js]",
-   "type": 3,
-   "filterable": 0,
-   "changeable": 0,
-   "api": "https://github.com/cluntop/tvbox/raw/refs/heads/main/js/ss/xp天堂.js"
-  },
-  {
-   "key": "女优色库",
-   "name": "女优色库[py]",
-   "type": 3,
-   "filterable": 0,
-   "changeable": 0,
-   "api": "https://github.com/cluntop/tvbox/raw/refs/heads/main/js/ss/女优色库.py"
-  },
+  
+ 
   {
    "key": "Jable",
    "name": "Jable[js]",
