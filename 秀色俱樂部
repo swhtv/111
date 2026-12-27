@@ -73,20 +73,6 @@
 
  
  
- {
-            "key": "csp_XYQHiker_鲨鱼av",
-            "name": "🔞鲨鱼av",
-            "type": 3,
-            "api": "csp_XYQHiker",
-            "searchable": 1,
-            "quickSearch": 0,
-            "filterable": 0,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/xwyjc/lwang/main/XYQHike/鲨鱼av.json",
-            "style": {
-                "type": "rect",
-                "ratio": 1.6
-            }
-        },       
      
 
         {
@@ -106,31 +92,10 @@
    "api": "https://www.jingpinx.com/api.php/provide/vod/",
    "ext": "proxy"
   },
-  {
-   "key": "souav",
-   "name": "souav ",
-   "type": 1,
-   "api": "https://api.souavzy.vip/api.php/provide/vod/?ac=list",
-   "playUrl": "https://jiexi.souavzyw.top/m3u8/?url=",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1
-  },
+
  
-        {
-            "key": "亚色影库",
-            "name": "🔞 亚色影库",
-            "type": 3,
-            "api": "csp_XYQHiker",
-            "searchable": 1,
-            "quickSearch": 0,
-            "filterable": 0,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/xwyjc/lwang/main/XYQHike/亚色影库.json",
-            "style": {
-                "type": "rect",
-                "ratio": 1.8
-            }
-        },
+        
+        
 
 
     {
