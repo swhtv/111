@@ -139,16 +139,6 @@
 
  {"key":"魔都 资源","name":"魔都｜SW采集","type":1,"api":"https://caiji.moduapi.cc/api.php/provide/vod/?ac=list","categories":["短剧","国产剧","香港剧","台湾剧","日本剧","韩国剧","欧美剧","泰国剧","海外剧","动作片","动漫电影","喜剧片","爱情片","科幻片","恐怖片","剧情片","战争片","悬疑片","惊悚片","犯罪片","记录片","大陆综艺","港台综艺","韩国综艺","欧美综艺","国产动漫","日韩动漫","欧美动漫","里番动漫"]},
 
-{
-            "key": "柠檬",
-            "name": "華哥-柠檬",
-            "type": 3,
-            "api": "csp_Nmvod",
-            "playerType": 2,
-            "jar": "https://ncstatic.clewm.net/rsrc/2025/0725/20/318ccef14687421637f5aa0ba1021e33.png;md5;939FFBC2941A28CA533F2653FA4B449E",
-            "ext": "7lj763gg402i7942503g839jg74h8h88highi40799jh6i6k454419l0l5184k0g549h0kg2i01i838i2h42g891lgg1"
-        },
-
 
 
 
@@ -299,30 +289,7 @@
         },
 
 
-        {
-            "key": "苹果",
-            "name": "🍎苹果｜華哥",
-            "type": 3,
-            "api": "csp_AppDrama",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1,
-            "ext": {
-                "appName": "小苹果",
-                "publicKey": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCduNEnfxGaLuQRk5ABzXHhPV43zi00sCHjLo8BYc+Wi6xXm2b4v0i28Sq4WlNCKhseft9fz8kO/qLr6/022o1RcuOU7e4GFL3U9WnNODwRBYSYWd+K8nqpI/tAUDmZEBGRWqjrc7x6aMl3A+xpnWkLbPCLsuhbuuUE3tv09oeOpwIDAQAB",
-                "dataKey": "S0VNDTJHOFHHCNMRAW5IV2TOS2PBPQ==",
-                "dataIv": "OC1A06E197EF10CF3F6058CA7A803B5E",
-                "pkg": "com.juechufsh.android.xpg1",
-                "host": "",
-                "site": "https://xpgandroid03-1372779881.cos.ap-beijing.myqcloud.com/app_xpg_android.txt",
-                "version": "1.0.0.3",
-                "decrypt": "0"
-            }
-        },
-  
-
-
-{"key":"新浪资源","name":"新浪资源 華哥","type":1,"api":"http://api.xinlangapi.com/xinlangapi.php/provide/vod/","searchable":1,"quickSearch":1},   
+     
 { "key": "360资源", "name": "360资源-華哥采集", "type": 1, "api": "https://360zy.com/api.php/seaxml/vod/", "searchable": 1, "changeable": 1, "categories": [ "国产动漫", "日韩动漫", "国产剧", "韩国剧", "日本剧", "电影片", "连续剧", "综艺片", "动漫片", "动作片", "喜剧片", "爱情片", "科幻片", "恐怖片", "剧情片", "战争片", "香港剧", "欧美剧", "记录片", "台湾剧", "海外剧", "泰国剧", "大陆综艺", "港台综艺", "日韩综艺", "欧美综艺", "欧美动漫", "港台动漫", "海外动漫" ] },
  {"key": "csp_XYQHiker_戏曲多多","name":"sw戏曲多多","type":3,"api":"csp_XYQHiker","searchable":1,"quickSearch":1,"filterable":1,"ext":"https://raw.githubusercontent.com/xyq254245/xyqonlinerule/refs/heads/main/XYQHiker/%E6%88%8F%E6%9B%B2%E5%A4%9A%E5%A4%9A.json"}, 
 	{"key": "直播转点播","name": "SW華哥TV直播","type": 3,"searchable": 0,"api": "https://raw.githubusercontent.com/zengjian03/han/e5a42b3a5b162f95f4ded760ea4b7ae64c141c72/2/lib/live2vod.js","ext": "https://raw.githubusercontent.com/swhtv/111/refs/heads/main/live-json"},
@@ -618,130 +585,6 @@
 
 
 
-
-
-{
-   "key": "youtube_jar",
-   "name": "油管 | Jar",
-   "type": 3,
-   "api": "csp_Youtube",
-   "jar": "https://github.com/cluntop/tvbox/raw/refs/heads/main/jar/yt_Shawn.jar",
-   "style": {
-    "type": "rect",
-    "ratio": 1.5
-   },
-   "ext": {
-    "json": "https://github.com/cluntop/tvbox/raw/refs/heads/main/lib/yt.json",
-    "lang": "zh-CN",
-    "region": "US"
-   }
-  },
-
-{
-   "key": "油管py",
-   "name": "油管 | PY",
-   "type": 3,
-   "api": "https://github.com/cluntop/tvbox/raw/refs/heads/main/py/ytb.py",
-   "searchable": 1,
-   "quickSearch": 1,
-   "style": {
-    "type": "rect",
-    "ratio": 1.33
-   },
-   "ext": {
-    "count": "https://github.com/cluntop/tvbox/raw/refs/heads/main/lib/yt2.json",
-    "cookie": ""
-   },
-   "filterable": 1
-  },
-
-{
-   "key": "华人so",
-   "name": "华人视频",
-   "type": 3,
-   "api": "csp_ProxySpider",
-   "searchable": 1,
-   "quickSearch": 1,
-   "style": {
-    "type": "rect",
-    "ratio": 1.33
-   },
-   "ext": {
-    "class": "Hua"
-   },
-   "filterable": 1
-  },
-
-{
-   "key": "py_huavod",
-   "name": "华视[py]",
-   "type": 3,
-   "api": "https://github.com/cluntop/tvbox/raw/refs/heads/main/py/huavod.py",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1
-  },
-{
-   "key": "py_4KAV",
-   "name": "4KAV[py]",
-   "type": 3,
-   "api": "https://github.com/cluntop/tvbox/raw/refs/heads/main/py/4KAV.py",
-   "quickSearch": 1,
-   "searchable": 1,
-   "filterable": 1
-  },
-{
-   "key": "py_ppnix",
-   "name": "PPnix[py]",
-   "type": 3,
-   "api": "https://github.com/cluntop/tvbox/raw/refs/heads/main/py/ppnix.py"
-  },
-
-{
-   "key": "py_libvio",
-   "name": "LIBVIO[py]",
-   "type": 3,
-   "api": "https://github.com/cluntop/tvbox/raw/refs/heads/main/py/libvio.py",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1
-  },
-
-{
-   "key": "py_kkys",
-   "name": "可可追剧[py]",
-   "type": 3,
-   "api": "https://github.com/cluntop/tvbox/raw/refs/heads/main/py/kkys.py",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1
-  },
-
-{
-   "key": "py_bubuzhuiju",
-   "name": "布布追剧[py]",
-   "type": 3,
-   "api": "https://github.com/cluntop/tvbox/raw/refs/heads/main/py/bubuzhuiju.py",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1
-  },
-{
-   "key": "py_wbbb",
-   "name": "歪比巴卜[py]",
-   "type": 3,
-   "api": "https://github.com/cluntop/tvbox/raw/refs/heads/main/py/wbbb.py",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1
-  },
-
-{
-   "key": "py_yangshipin",
-   "name": "直播[py]",
-   "type": 3,
-   "api": "https://github.com/cluntop/tvbox/raw/refs/heads/main/py/yangshipin.py"
-  },
 
 
 
